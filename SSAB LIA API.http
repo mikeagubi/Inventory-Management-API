@@ -1,0 +1,6 @@
+@SSAB_LIA_API_HostAddress = http://localhost:5244
+
+GET {{SSAB_LIA_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
